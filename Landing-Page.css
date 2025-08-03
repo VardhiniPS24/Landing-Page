@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #ffffff;
+  color: #000000;
+  scroll-behavior: smooth;
+}
+
+.header {
+  background: #2f2f2f;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header span{
+    color: rgb(66, 116, 209);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  font-size: large;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00d1ff;
+}
+
+.hero {
+  background: url('https://source.unsplash.com/1600x900/?technology,conference') no-repeat center/cover;
+  color: rgb(0, 0, 0);
+  padding: 5rem 2rem;
+  text-align: center;
+  margin-top: 70px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.btn {
+  background: #00d1ff;
+  color: #000;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #00aacc;
+}
+
+.section {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 120px;
+}
+
+.section h2{
+    justify-content: center;
+    margin-left: 370px;
+}
+
+.section p{
+    justify-content: center;
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 2rem;
+  margin-top: 10px;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  transition: transform 0.3s;
+  gap: 3rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.form-section input, .form-section button {
+  width: 500px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  margin-left: 200px;
+  border: none;
+  border-radius: 6px;
+  background: #c2c0c0;
+}
+
+.form-section button {
+  background: #00d1ff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    flex-direction: row;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section h2 {  
+  margin-left: 120px;
+}
+
+.card{
+    width: 400px;
+}
+
+.form-section input, .form-section button{
+    margin-left: 5px;
+     width: 400px;
+}
+ 
+}
